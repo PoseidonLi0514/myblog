@@ -1,9 +1,21 @@
 {
 	"[markdown]": {
+		"editor.quickSuggestions": {
+			"other": "on",
+			"comments": "off",
+			"strings": "off"
+		},
+		"editor.wordBasedSuggestions": "off",
 		"editor.tabCompletion": "onlySnippets",
 		"editor.snippetSuggestions": "top"
 	},
 	"[mdx]": {
+		"editor.quickSuggestions": {
+			"other": "on",
+			"comments": "off",
+			"strings": "off"
+		},
+		"editor.wordBasedSuggestions": "off",
 		"editor.tabCompletion": "onlySnippets",
 		"editor.snippetSuggestions": "top"
 	}
