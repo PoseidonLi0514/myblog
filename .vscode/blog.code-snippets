@@ -53,5 +53,13 @@
 			"",
 			"1. "
 		]
+	},
+	"Update Date": {
+		"scope": "markdown,mdx",
+		"prefix": ["upd", "updated"],
+		"description": "插入今天的 updated 更新日期",
+		"body": [
+			"updated: $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE$0"
+		]
 	}
 }
