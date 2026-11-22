@@ -1,0 +1,10 @@
+{
+	"[markdown]": {
+		"editor.tabCompletion": "onlySnippets",
+		"editor.snippetSuggestions": "top"
+	},
+	"[mdx]": {
+		"editor.tabCompletion": "onlySnippets",
+		"editor.snippetSuggestions": "top"
+	}
+}

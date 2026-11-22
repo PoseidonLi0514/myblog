@@ -1,0 +1,57 @@
+{
+	"Blog Post Frontmatter": {
+		"scope": "markdown,mdx",
+		"prefix": ["post", "fm"],
+		"description": "生成博客文章 Frontmatter（Tab 依次切换字段）",
+		"body": [
+			"---",
+			"title: ${1:文章标题}",
+			"date: $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			"description: ${2:一句话简介}",
+			"category: ${3|技术,周报,杂谈|}",
+			"tags: [${4}]",
+			"---",
+			"",
+			"$0"
+		]
+	},
+	"Blog Post Frontmatter (Full)": {
+		"scope": "markdown,mdx",
+		"prefix": ["post-full", "draft"],
+		"description": "生成完整 Frontmatter（含 draft / toc 可选项）",
+		"body": [
+			"---",
+			"title: ${1:文章标题}",
+			"date: $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			"description: ${2:一句话简介}",
+			"category: ${3|技术,周报,杂谈|}",
+			"tags: [${4}]",
+			"draft: ${5|true,false|}",
+			"toc: ${6|true,false|}",
+			"---",
+			"",
+			"$0"
+		]
+	},
+	"Weekly Report Frontmatter": {
+		"scope": "markdown,mdx",
+		"prefix": ["wr", "weekly"],
+		"description": "生成周报模板（自动填年份与日期）",
+		"body": [
+			"---",
+			"title: 周报 $CURRENT_YEAR · 第 ${1:XX} 周",
+			"date: $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+			"description: ${2:本周总结}",
+			"category: 周报",
+			"---",
+			"",
+			"## 本周",
+			"",
+			"1. $0",
+			"",
+			"## 下周",
+			"",
+			"1. "
+		]
+	}
+}
