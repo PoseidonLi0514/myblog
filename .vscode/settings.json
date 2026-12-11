@@ -18,5 +18,8 @@
 		"editor.wordBasedSuggestions": "off",
 		"editor.tabCompletion": "onlySnippets",
 		"editor.snippetSuggestions": "top"
+	},
+	"markdown.copyFiles.destination": {
+		"/src/content/posts/**/*": "/src/assets/posts/${documentBaseName}/"
 	}
 }
